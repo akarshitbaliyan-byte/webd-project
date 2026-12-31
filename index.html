@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - BazaarBee</title>
+    <link rel="stylesheet" href="p.css">
+</head>
+
+<body>
+    <header id="top">
+        <h1><a href="#top">BazaarBee</a></h1>
+        <form action="bazaar.html" method="get">
+            <label for="search">Search</label>
+            <input type="search" id="search" name="search" placeholder="Search products">
+            <input type="submit" value="Go">
+        </form>
+        <p><a href="#signin">Sign In</a> | <a href="#cart">Cart (2)</a></p>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#cart">Cart</a></li>
+            <li><a href="#checkout">Checkout</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="strip">
+            <a href="#products">Electronics</a>
+            <a href="#products">Fashion</a>
+            <a href="#products">Books</a>
+            <a href="#products">Today's Offers</a>
+        </section>
+        <section class="banner">
+            <h2>Big Bee Sale</h2>
+            <p>Good deals on electronics, fashion and books.</p>
+            <a class="button" href="#products">Shop Now</a>
+        </section>
+
+        <h2 id="products">All Products</h2>
+        <article class="card">
+            <img src="https://m.media-amazon.com/images/I/61qArVOtW3L._AC_UF1000,1000_QL80_.jpg"
+                alt="Wireless Headphones">
+            <h3>Wireless Headphones</h3>
+            <p class="price">&#8377;1499 <del>&#8377;2999</del></p>
+            <a class="button" href="#cart">Add to Cart</a>
+        </article>
+        <article class="card">
+            <img src="https://www.titan.co.in/dw/image/v2/BKDD_PRD/on/demandware.static/-/Sites-titan-master-catalog/default/dw25d86b4b/images/Titan/Catalog/90298NP01K_1.jpg?sw=600&sh=600"
+                alt="Smart Watch">
+            <h3>Smart Watch</h3>
+            <p class="price">&#8377;2299 <del>&#8377;3999</del></p>
+            <a class="button" href="#cart">Add to Cart</a>
+        </article>
+        <article class="card">
+            <img src="https://m.media-amazon.com/images/I/7101mxxpNPL.jpg" alt="Bluetooth Speaker">
+            <h3>Bluetooth Speaker</h3>
+            <p class="price">&#8377;999 <del>&#8377;1799</del></p>
+            <a class="button" href="#cart">Add to Cart</a>
+        </article>
+        <article class="card">
+            <img src="https://cdn.yourdesignstore.in/uploads/yds/productImages/full/177461375482081434da39-ee10-44bc-a578-58cd64af8105.jpg"
+                alt="Cotton T-Shirt">
+            <h3>Cotton T-Shirt</h3>
+            <p class="price">&#8377;399 <del>&#8377;799</del></p>
+            <a class="button" href="#cart">Add to Cart</a>
+        </article>
+        <article class="card">
+            <img src="https://m.media-amazon.com/images/I/614TTcciEDL._AC_UY1000_.jpg" alt="Running Shoes">
+            <h3>Running Shoes</h3>
+            <p class="price">&#8377;1799 <del>&#8377;2999</del></p>
+            <a class="button" href="#cart">Add to Cart</a>
+        </article>
+        <article class="card">
+            <img src="https://assets.myntassets.com/w_412,q_50,,dpr_3,fl_progressive,f_webp/assets/images/2026/MARCH/4/cdiN8nSM_de296524aceb48208419c95f607552c8.jpg"
+                alt="College Backpack">
+            <h3>College Backpack</h3>
+            <p class="price">&#8377;899 <del>&#8377;1499</del></p>
+            <a class="button" href="#cart">Add to Cart</a>
+        </article>
+        <article class="card">
+            <img src="https://m.media-amazon.com/images/I/51+PxtcR8JL.jpg" alt="Web Design Book">
+            <h3>Web Design Book</h3>
+            <p class="price">&#8377;450 <del>&#8377;600</del></p>
+            <a class="button" href="#cart">Add to Cart</a>
+        </article>
+        <article class="card">
+            <img src="https://img.wishs.in/products/61e878f7-b8b5-49a5-935d-8c881b181d47/customized-love-story-book-6-af4230ee.webp"
+                alt="Story Novel">
+            <h3>Story Novel</h3>
+            <p class="price">&#8377;250 <del>&#8377;399</del></p>
+            <a class="button" href="#cart">Add to Cart</a>
+        </article>
+        <div class="end"></div>
+        <h2 id="cart">Shopping Cart</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Qty</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Wireless Headphones</td>
+                    <td>&#8377;1499</td>
+                    <td>1</td>
+                    <td>&#8377;1499</td>
+                </tr>
+                <tr>
+                    <td>Cotton T-Shirt</td>
+                    <td>&#8377;399</td>
+                    <td>2</td>
+                    <td>&#8377;798</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <th colspan="3">Grand Total</th>
+                    <th>&#8377;2297</th>
+                </tr>
+            </tfoot>
+        </table>
+        <p><a class="button" href="#checkout">Proceed to Buy</a></p>
+        <form class="box" id="checkout" action="bazaar.html" method="get">
+            <fieldset>
+                <legend>Checkout</legend>
+                <label for="checkout-name">Full Name</label>
+                <input type="text" id="checkout-name" name="name" required>
+                <label for="mobile">Mobile Number</label>
+                <input type="tel" id="mobile" name="mobile" required pattern="[0-9]{10}">
+                <label for="address">Address</label>
+                <textarea id="address" name="address" rows="3" required></textarea>
+                <label for="pay">Payment Method</label>
+                <select id="pay" name="pay">
+                    <option>Cash on Delivery</option>
+                    <option>UPI</option>
+                </select>
+                <input type="submit" value="Place Order">
+            </fieldset>
+        </form>
+        <form class="box" id="signin" action="bazaar.html" method="get">
+            <fieldset>
+                <legend>Sign In</legend>
+                <label for="signin-email">Email</label>
+                <input type="email" id="signin-email" name="email" required>
+                <label for="signin-password">Password</label>
+                <input type="password" id="signin-password" required minlength="6">
+                <input type="submit" value="Sign In">
+            </fieldset>
+        </form>
+    </main>
+
+    <footer>
+        <section class="foot">
+            <div>
+                <h3>About</h3>
+                <p>BazaarBee is a college project store.</p>
+            </div>
+            <div>
+                <h3>Help</h3>
+                <p><a href="#cart">Your Cart</a><br><a href="#checkout">Checkout</a><br><a href="#signin">Sign In</a>
+                </p>
+            </div>
+            <div>
+                <h3>Our Promise</h3>
+                <p>7 day replacement<br>Cash on Delivery</p>
+            </div>
+        </section>
+        <p><a href="#top">Back to top</a></p>
+        <p>&copy; 2026 BazaarBee (college project)</p>
+    </footer>
+</body>
+
+</html>
